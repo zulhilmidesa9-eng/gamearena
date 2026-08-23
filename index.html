@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html>
+
 <head>
 
-<title>BIO-ARENA | Biology Game Hub</title>
+<title>BIO-ARENA | 3D Biology World</title>
 
 <link rel="stylesheet" href="style.css">
 
@@ -12,128 +13,38 @@
 <body>
 
 
-<header>
+<div id="title">
 
 <h1>🧬 BIO-ARENA</h1>
-<p>Biology Adventure Game Ecosystem</p>
 
-</header>
-
-
-
-<section class="player">
-
-<h2>Explorer Profile</h2>
-
-<div class="stats">
-
-<div>
-⭐ Level
-<br>
-<span id="level">1</span>
-</div>
-
-
-<div>
-🏆 Score
-<br>
-<span id="score">0</span>
-</div>
-
-
-<div>
-🌱 Energy
-<br>
-<span id="energy">100</span>
-</div>
+<p>Future Biology Exploration World</p>
 
 </div>
 
-</section>
+
+
+<div id="world"></div>
 
 
 
+<div id="info">
 
+<h2 id="zone">
+Select Biology Zone
+</h2>
 
-<section class="games">
-
-
-<h2>Select Mission</h2>
-
-
-<div class="game-card">
-
-
-<h3>🧬 DNA Explorer</h3>
-
-<p>
-Discover genetic mysteries and decode DNA sequences.
+<p id="description">
+Explore the future of biological science.
 </p>
 
-<button onclick="playGame('dna')">
-Start Mission
-</button>
-
-
 </div>
 
 
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
-<div class="game-card">
+<script src="world.js"></script>
 
-
-<h3>🌎 Ecosystem Guardian</h3>
-
-<p>
-Protect biodiversity and restore ecosystems.
-</p>
-
-<button onclick="playGame('eco')">
-Start Mission
-</button>
-
-
-</div>
-
-
-
-
-
-
-<div class="game-card">
-
-
-<h3>🔬 Lab Challenge</h3>
-
-<p>
-Solve biology experiments and earn rewards.
-</p>
-
-<button onclick="playGame('lab')">
-Start Mission
-</button>
-
-
-</div>
-
-
-
-</section>
-
-
-
-
-<div id="result">
-
-Choose your mission!
-
-</div>
-
-
-
-
-<script src="game.js"></script>
 
 </body>
 
