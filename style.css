@@ -1,21 +1,32 @@
 body{
 
 margin:0;
+overflow:hidden;
+background:#020510;
 font-family:Arial;
-background:#050816;
 color:white;
-text-align:center;
 
 }
 
 
 
-header{
+#world{
 
-padding:40px;
+width:100vw;
+height:100vh;
 
-background:
-linear-gradient(135deg,#00ff99,#0066ff);
+}
+
+
+
+#title{
+
+position:absolute;
+top:30px;
+left:50%;
+transform:translateX(-50%);
+text-align:center;
+z-index:10;
 
 }
 
@@ -24,86 +35,30 @@ linear-gradient(135deg,#00ff99,#0066ff);
 h1{
 
 font-size:60px;
-
-}
-
-
-
-.player{
-
-padding:40px;
-
-}
-
-
-
-.stats{
-
-display:flex;
-justify-content:center;
-gap:30px;
-
-}
-
-
-
-.stats div{
-
-background:#111936;
-padding:25px;
-border-radius:20px;
-width:150px;
-
-}
-
-
-
-.games{
-
-padding:40px;
-
-}
-
-
-
-.game-card{
-
-display:inline-block;
-background:#111936;
-width:280px;
-margin:20px;
-padding:30px;
-border-radius:25px;
-
-}
-
-
-
-.game-card:hover{
-
-transform:scale(1.05);
-
-}
-
-
-
-button{
-
-padding:15px 30px;
-border:none;
-border-radius:30px;
-background:#00ff99;
-cursor:pointer;
-font-weight:bold;
-
-}
-
-
-
-#result{
-
-margin:40px;
-font-size:30px;
 color:#00ff99;
+text-shadow:0 0 20px #00ff99;
+
+}
+
+
+
+#info{
+
+position:absolute;
+bottom:40px;
+left:50%;
+transform:translateX(-50%);
+
+background:rgba(0,0,0,0.6);
+
+padding:25px;
+
+border-radius:20px;
+
+text-align:center;
+
+width:400px;
+
+border:1px solid #00ff99;
 
 }
